@@ -1,0 +1,93 @@
+{
+  "name": "Culinary Assistant Agent",
+  "description": "An AI agent that helps with recipes, meal planning, ingredient substitutions, and cooking techniques.",
+  "version": "1.0.0",
+  "url": "https://api.culinary-assistant.example.com/agent",
+
+  "provider": {
+    "organization": "Gourmet AI Inc.",
+    "url": "https://gourmet-ai.example.com"
+  },
+
+  "documentationUrl": "https://docs.culinary-assistant.example.com",
+
+  "authentication": {
+    "schemes": ["apiKey"],
+    "credentials": "https://api.culinary-assistant.example.com/auth"
+  },
+
+  "capabilities": {
+    "streaming": true,
+    "pushNotifications": false,
+    "extendedAgentCard": true
+  },
+
+  "defaultInputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "application/json",
+    "text/plain"
+  ],
+
+  "skills": [
+    {
+      "id": "generate-recipe",
+      "name": "Generate Recipe",
+      "description": "Creates recipes based on ingredients, cuisine, or dietary preferences.",
+      "tags": ["cooking", "recipes", "generation"],
+      "examples": [
+        "Give me a Thai curry recipe with chicken",
+        "Create a vegetarian pasta dish"
+      ],
+      "inputModes": ["text/plain"],
+      "outputModes": ["application/json", "text/plain"]
+    },
+    {
+      "id": "ingredient-substitution",
+      "name": "Ingredient Substitution",
+      "description": "Suggests substitutions for ingredients based on availability or dietary restrictions.",
+      "tags": ["cooking", "substitution", "dietary"],
+      "examples": [
+        "What can I use instead of buttermilk?",
+        "Substitute eggs in baking"
+      ],
+      "inputModes": ["text/plain"],
+      "outputModes": ["text/plain"]
+    },
+    {
+      "id": "meal-planning",
+      "name": "Meal Planning",
+      "description": "Generates weekly meal plans based on preferences and constraints.",
+      "tags": ["planning", "meals", "nutrition"],
+      "examples": [
+        "Plan a week of keto meals",
+        "Give me a 5-day high-protein meal plan"
+      ],
+      "inputModes": ["application/json", "text/plain"],
+      "outputModes": ["application/json"]
+    },
+    {
+      "id": "nutrition-analysis",
+      "name": "Nutrition Analysis",
+      "description": "Analyzes recipes and provides nutritional breakdowns.",
+      "tags": ["nutrition", "health"],
+      "examples": [
+        "Calculate calories for this recipe",
+        "Analyze macros for a chicken salad"
+      ],
+      "inputModes": ["application/json", "text/plain"],
+      "outputModes": ["application/json"]
+    }
+  ],
+
+  "contact": {
+    "email": "support@culinary-assistant.example.com"
+  },
+
+  "legal": {
+    "termsOfService": "https://culinary-assistant.example.com/terms",
+    "privacyPolicy": "https://culinary-assistant.example.com/privacy"
+  }
+}
